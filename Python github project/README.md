@@ -103,4 +103,3 @@ git push -u origin main
 ```
 
 Upload this `README.md`, the source file, the `tests/` folder and the `docs/` folder.
-
