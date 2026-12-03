@@ -1,0 +1,37 @@
+CONTACT MANAGEMENT SYSTEM - TEST CASE DEMONSTRATION
+Author: Zaid Shafqut | RUID: RU-26-02560 | PS No: 8
+
+--- Test Case 1: Normal Input (Option 1 - Add) ---
+Name: Ravi Sharma
+Phone: 9876543210
+Email: ravi@mail.com
+Output: Contact added: Ravi Sharma | 9876543210
+
+--- Test Case 2: Boundary / Minimum Input (10-digit phone, no email) ---
+Name: Neha Rao
+Phone: 9999999999
+Email: (blank)
+Output: Contact added: Neha Rao | 9999999999
+
+--- Test Case 3a: Invalid Input (short phone) ---
+Name: Amit
+Phone: 98765
+Output: Invalid phone number. Enter exactly 10 digits.
+
+--- Test Case 3b: Invalid Input (duplicate phone) ---
+Name: Amit
+Phone: 9876543210
+Output: Contact with this number already exists.
+
+--- Test Case 4a: Option 3 - Search by name ---
+Search: Ravi
+Output: Ravi Sharma | 9876543210 | ravi@mail.com
+
+--- Test Case 4b: Option 4 - Update phone ---
+Name: Ravi Sharma
+New phone: 9123456780
+Output: Phone updated: 9123456780
+
+--- Test Case 4c: Option 5 - Delete ---
+Name: Neha Rao
+Output: Contact 'Neha Rao' deleted. Total contacts: 1
